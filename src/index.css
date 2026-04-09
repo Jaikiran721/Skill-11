@@ -1,0 +1,64 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Main container */
+#root {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  color: #6a0dad;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #333;
+  margin-top: 20px;
+}
+
+/* Buttons */
+button {
+  margin: 8px;
+  padding: 8px 14px;
+  border: none;
+  background-color: #6a0dad;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #4b0082;
+}
+
+/* Dropdown */
+select {
+  margin: 10px;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Card style for data */
+p {
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: white;
+  text-align: left;
+}
+
+/* Layout spacing */
+div {
+  margin-top: 10px;
+}
